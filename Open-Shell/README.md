@@ -1,0 +1,1 @@
+Import the configuration file through Open-Shell Settings - Backup - Load from XML File.
