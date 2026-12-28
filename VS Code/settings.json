@@ -33,5 +33,5 @@
     "workbench.settings.enableNaturalLanguageSearch": false,
     "chat.titleBar.signIn.enabled": false,
     "workbench.modernUIFrostedGlass": false,
-    "workbench.colorTheme": "Visual Studio 2017 Dark - C++",
+    "workbench.colorTheme": "Visual Studio 2017 Dark - C++"
 }

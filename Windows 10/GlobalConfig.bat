@@ -3,6 +3,9 @@
 :: Disable metro boot menu
 bcdedit /set {default} bootmenupolicy legacy
 
+:: Disable boot screen
+bcdedit /set {default} bootuxdisabled yes
+
 :: Disable hibernation
 powercfg -h off
 

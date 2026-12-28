@@ -4,7 +4,7 @@ A collection of Windows 10 registry tweaks and scripts that I personally use on 
 ## Files
 - ClassesRoot.reg - Adds a Command Prompt option to the folder context menu.
 - GlobalConfig.bat - Enables the legacy boot menu and disables hibernation, sleep, and display timeout.
-- GlobalSoftware.reg - Configures the emoji picker for all languages, disables the advertising ID and Web Search, disables telemetry, disabled Edge shortcut after updates, and configures Windows Update to use manual updates.
+- GlobalSoftware.reg - Configures the emoji picker for all languages, disables the advertising ID and Web Search, disables telemetry, disables Edge shortcut after updates, disables online tips in Settings, disables UAC secure desktop (optional), disables Insider page in Update and Security category, and configures Windows Update to use manual updates.
 - GlobalSystem.reg - Disables automatic restart after BSOD, hibernation, Fast Startup, Windows Search, and SysMain.
 - RemoveEdge.bat - Removes Microsoft Edge (Chromium) and Edge Update while keeping the WebView2.
 - UserControlPanel.reg - Configures Sticky Keys, sets the Blank Screen screensaver, disables window animations, opts out of sharing the preferred language list with websites, and reduces menu and mouse hover delays.
