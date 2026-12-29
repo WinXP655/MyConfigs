@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Set Svchost Split Threshold to <64 GB RAM
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control]
+"SvcHostSplitThresholdInKB"=dword:04000000
