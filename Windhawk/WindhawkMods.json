@@ -1,5 +1,25 @@
 {
   "format": "windhawk-user-data-v1",
+  "appSettings": {
+    "language": "ru",
+    "theme": "auto",
+    "disableUpdateCheck": false,
+    "devModeOptOut": false,
+    "hideTrayIcon": false,
+    "alwaysCompileModsLocally": true,
+    "dontAutoShowToolkit": true,
+    "disableToolkitHotkey": true,
+    "modTasksDialogDelay": 5000,
+    "loggingVerbosity": 0,
+    "engine": {
+      "loggingVerbosity": 0,
+      "include": [],
+      "exclude": [],
+      "injectIntoCriticalProcesses": false,
+      "injectIntoIncompatiblePrograms": false,
+      "injectIntoGames": false
+    }
+  },
   "mods": [
     {
       "modId": "explorer-details-better-file-sizes",
@@ -11,6 +31,16 @@
         "disableKbOnlySizes": "1",
         "useIecTerms": 0
       }
+    },
+    {
+      "modId": "f1-blocker",
+      "version": "0.0.3",
+      "name": "F1 Blocker"
+    },
+    {
+      "modId": "lm-mediakey-explorer-fix",
+      "version": "1.1",
+      "name": "Play-Media-Key fix in Explorer"
     },
     {
       "modId": "lm-ppee-wow64",
