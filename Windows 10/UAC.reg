@@ -1,5 +1,0 @@
-Windows Registry Editor Version 5.00
-
-; Disable UAC secure desktop (appears faster but less secure)
-[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
-"PromptOnSecureDesktop"=dword:00000000
